@@ -12,7 +12,7 @@ The project represents the homepage of an online platform focused on building co
 
 The project is published using **GitHub Pages**.
 
-🔗 [View GathSession Online](GITHUB-PAGES-URL)
+🔗 [View GathSession Online](https://neusgil.github.io/project-gathsession/)
 
 ## Technologies Used
 
