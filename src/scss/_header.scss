@@ -1,0 +1,105 @@
+@use "variables" as v;
+
+// =========================
+// HEADER
+// =========================
+
+.header {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  z-index: 10;
+}
+
+// =========================
+// LOGO
+// =========================
+
+.header__logo {
+  position: absolute;
+  top: 37px;
+  left: 160px;
+
+  font-family: v.$font-title;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+
+  color: v.$color-white;
+  text-decoration: none;
+
+  transition: opacity 0.3s ease;
+
+  // Color rosa en "Gath" y en el punto final
+  span:first-child,
+  span:last-child {
+    color: v.$color-pink;
+  }
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+// =========================
+// NAVIGATION
+// =========================
+
+.header__nav {
+  position: absolute;
+  top: 47px;
+  left: 1137px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 519px;
+}
+
+// =========================
+// NAVIGATION LINKS
+// =========================
+
+.header__link {
+  position: relative;
+
+  font-family: v.$font-main;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+
+  color: v.$color-white;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: v.$color-pink;
+  }
+}
+
+// =========================
+// ACTIVE LINK
+// =========================
+
+.header__link--active {
+  color: v.$color-white;
+
+  // Línea rosa bajo "Home"
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+
+    width: 24px;
+    height: 3px;
+
+    background-color: v.$color-pink;
+  }
+
+  &:hover {
+    color: v.$color-pink;
+  }
+}

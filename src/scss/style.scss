@@ -1,0 +1,36 @@
+// =========================
+// IMPORTS
+// =========================
+
+@use "variables";
+@use "header";
+@use "hero";
+
+// =========================
+// GLOBAL STYLES
+// =========================
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  overflow: hidden;
+}
+
+body {
+  width: 1920px;
+  height: 1080px;
+
+  overflow: hidden;
+
+  background-color: #2b2d38;
+}

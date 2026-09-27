@@ -1,0 +1,220 @@
+@use "variables" as v;
+
+// =========================
+// HERO
+// =========================
+
+.hero {
+  position: relative;
+
+  width: 1920px;
+  height: 960px;
+
+  background-color: v.$color-black;
+
+  // =========================
+  // MAIN CONTENT
+  // =========================
+
+  &__content {
+    position: absolute;
+    top: 96px;
+    left: 160px;
+  }
+
+  // Title
+  &__title {
+    width: 784px;
+    height: 303px;
+    margin: 0;
+
+    font-family: v.$font-title;
+    font-size: 95px;
+    font-weight: 700;
+    line-height: 1;
+
+    color: v.$color-white;
+  }
+
+  // Description
+  &__description {
+    width: 648px;
+    margin: 10px 0 0;
+
+    font-family: v.$font-main;
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 40px;
+
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  // =========================
+  // ACTIONS
+  // =========================
+
+  &__actions {
+    display: flex;
+    align-items: center;
+
+    width: 420px;
+    height: 60px;
+    margin-top: 32px;
+  }
+
+  // Get Started
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 240px;
+    height: 60px;
+
+    border-radius: 16px;
+    background-color: v.$color-pink;
+
+    font-family: v.$font-main;
+    font-size: 18px;
+    font-weight: 400;
+
+    color: v.$color-white;
+    text-decoration: none;
+
+    transition: transform 0.2s ease, opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+  }
+
+  // Learn More
+  &__learn {
+    display: flex;
+    align-items: center;
+
+    margin-left: 32px;
+
+    font-family: v.$font-main;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+
+    color: v.$color-white;
+    text-decoration: underline;
+
+    transition: opacity 0.2s ease;
+
+    img {
+      width: 40px;
+      height: 40px;
+      margin-left: 6px;
+    }
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  // =========================
+  // DECORATIVE CIRCLES
+  // =========================
+
+  &__circle {
+    position: absolute;
+
+    border: 1px solid rgba(225, 225, 225, 0.25);
+    border-radius: 50%;
+
+    // Small circle
+    &--small {
+      top: 420px;
+      left: 1217px;
+
+      width: 850px;
+      height: 850px;
+    }
+
+    // Large circle
+    &--large {
+      top: 143px;
+      left: 971px;
+
+      width: 1102px;
+      height: 1102px;
+    }
+  }
+
+  // =========================
+  // GALLERY
+  // =========================
+
+  &__gallery {
+    position: absolute;
+    top: 54px;
+    left: 971px;
+    z-index: 3;
+
+    width: 949px;
+    height: 906px;
+
+    object-fit: contain;
+    pointer-events: none;
+  }
+
+  // =========================
+  // SERVICES
+  // =========================
+
+  &__services {
+    position: absolute;
+    top: 779px; // 899px in Figma - 120px header
+    left: 160px;
+
+    display: flex;
+    align-items: center;
+    gap: 48px;
+
+    width: 616px;
+    height: 64px;
+  }
+
+  // Individual service
+  &__service {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    height: 64px;
+
+    &--community {
+      width: 190px;
+    }
+
+    &--events {
+      width: 141px;
+    }
+
+    &--information {
+      width: 189px;
+    }
+  }
+
+  // Service icon
+  &__service-icon {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+  }
+
+  // Service text
+  &__service-text {
+    font-family: v.$font-main;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+
+    color: v.$color-white;
+  }
+}
