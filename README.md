@@ -6,7 +6,7 @@ The project represents the homepage of an online platform focused on building co
 
 ## Preview
 
-![GathSession Preview](images/preview-gathsession.png)
+![GathSession Preview](public/images/preview-gathsession.png)
 
 ## Live Demo
 
