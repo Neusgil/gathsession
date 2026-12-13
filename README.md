@@ -12,7 +12,7 @@ The project represents the homepage of an online platform focused on building co
 
 The project is published using **GitHub Pages**.
 
-🔗 [View GathSession Online](https://neusgil.github.io/project-gathsession/)
+🔗 [View GathSession Online](https://neusgil.github.io/gathsession/)
 
 ## Technologies Used
 
@@ -99,6 +99,6 @@ During the development of this project, I worked especially on:
 
 ## Author
 
-**María Nieves**
+**Neus Gil**
 
 GitHub: **Neusgil**
